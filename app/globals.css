@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fef9f3;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  
+  /* Custom colors for kids theme */
+  --color-kids-yellow: #fef3c7;
+  --color-kids-pink: #fce7f3;
+  --color-kids-blue: #dbeafe;
+  --color-kids-amber: #f59e0b;
+  --color-kids-amber-light: #fbbf24;
+  --color-kids-amber-dark: #d97706;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #fef9f3;
+    --foreground: #171717;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Comic Sans MS', 'Chalkboard SE', 'Comic Neue', cursive, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fef3c7;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fbbf24;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b;
+}
+
+/* Selection color */
+::selection {
+  background: #fbbf24;
+  color: #78350f;
+}

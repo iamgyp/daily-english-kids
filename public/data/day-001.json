@@ -1,0 +1,62 @@
+{
+  "day": 1,
+  "theme": "Wake Up",
+  "emoji": "🌅",
+  "sentences": [
+    {
+      "id": 1,
+      "english": "Wake up, sweetie!",
+      "chinese": "宝贝，起床啦！",
+      "keywords": [
+        {"word": "Wake up", "emoji": "☀️"},
+        {"word": "sweetie", "emoji": "🍯"}
+      ],
+      "imagePrompt": "Cute cartoon child waking up in bed, morning sunlight, warm colors, Pixar style, 3D render, soft lighting, cozy bedroom"
+    },
+    {
+      "id": 2,
+      "english": "Good morning! Did you sleep well?",
+      "chinese": "早上好！睡得好吗？",
+      "keywords": [
+        {"word": "Good morning", "emoji": "🌞"},
+        {"word": "sleep", "emoji": "😴"}
+      ],
+      "imagePrompt": "Cute cartoon child stretching in bed, happy expression, morning scene, Pixar style, 3D render, warm colors"
+    },
+    {
+      "id": 3,
+      "english": "Good morning! I slept very well, thank you. And you?",
+      "chinese": "早上好！我睡得很好，谢谢你。你呢？",
+      "keywords": [
+        {"word": "slept well", "emoji": "😊"},
+        {"word": "thank you", "emoji": "🙏"}
+      ],
+      "imagePrompt": "Cute cartoon child smiling in bed, thumbs up, happy morning, Pixar style, 3D render, cheerful colors"
+    },
+    {
+      "id": 4,
+      "english": "I slept well too. I feel energetic today.",
+      "chinese": "我也睡得不错，今天感觉很有精神。",
+      "keywords": [
+        {"word": "energetic", "emoji": "⚡"},
+        {"word": "today", "emoji": "📅"}
+      ],
+      "imagePrompt": "Cute cartoon child jumping with energy, excited expression, bright colors, Pixar style, 3D render"
+    },
+    {
+      "id": 5,
+      "english": "That's great! Have a nice day!",
+      "chinese": "太棒啦！祝你今天愉快！",
+      "keywords": [
+        {"word": "great", "emoji": "👍"},
+        {"word": "nice day", "emoji": "🌈"}
+      ],
+      "imagePrompt": "Cute cartoon child with rainbow and sunshine, happy celebration, Pixar style, 3D render, colorful"
+    }
+  ],
+  "encouragements": [
+    "Great job! 🌟",
+    "You're amazing! 💪",
+    "Super star! ⭐"
+  ]
+}

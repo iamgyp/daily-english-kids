@@ -1,0 +1,62 @@
+{
+  "day": 2,
+  "theme": "Meal Time",
+  "emoji": "🍽️",
+  "sentences": [
+    {
+      "id": 1,
+      "english": "It's time for breakfast, honey!",
+      "chinese": "宝贝，该吃早饭啦！",
+      "keywords": [
+        {"word": "breakfast", "emoji": "🥞"},
+        {"word": "honey", "emoji": "🍯"}
+      ],
+      "imagePrompt": "Cute cartoon child at breakfast table, pancakes and milk, happy family meal, Pixar style, 3D render, warm kitchen"
+    },
+    {
+      "id": 2,
+      "english": "Wash your hands before eating.",
+      "chinese": "吃饭前要洗手哦。",
+      "keywords": [
+        {"word": "Wash hands", "emoji": "🧼"},
+        {"word": "eating", "emoji": "🍽️"}
+      ],
+      "imagePrompt": "Cute cartoon child washing hands at sink, soap bubbles, clean and bright, Pixar style, 3D render"
+    },
+    {
+      "id": 3,
+      "english": "Yummy! This tastes delicious!",
+      "chinese": "好吃！这个真美味！",
+      "keywords": [
+        {"word": "Yummy", "emoji": "😋"},
+        {"word": "delicious", "emoji": "👌"}
+      ],
+      "imagePrompt": "Cute cartoon child enjoying food, happy eating expression, colorful healthy food, Pixar style, 3D render"
+    },
+    {
+      "id": 4,
+      "english": "Thank you for the meal, Mommy!",
+      "chinese": "谢谢妈妈做的饭！",
+      "keywords": [
+        {"word": "Thank you", "emoji": "🙏"},
+        {"word": "meal", "emoji": "🍱"}
+      ],
+      "imagePrompt": "Cute cartoon child hugging mother, grateful expression, warm family moment, Pixar style, 3D render"
+    },
+    {
+      "id": 5,
+      "english": "I'm full! That was so good!",
+      "chinese": "我吃饱了！太好吃了！",
+      "keywords": [
+        {"word": "full", "emoji": "😊"},
+        {"word": "so good", "emoji": "❤️"}
+      ],
+      "imagePrompt": "Cute cartoon child with full belly, satisfied smile, empty plate, Pixar style, 3D render, happy"
+    }
+  ],
+  "encouragements": [
+    "Great job! 🌟",
+    "You're amazing! 💪",
+    "Super star! ⭐"
+  ]
+}

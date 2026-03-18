@@ -247,6 +247,25 @@ export default function Home() {
               </h1>
               <p className="text-sm text-amber-600/70">{currentDayData.theme}</p>
             </div>
+            {/* Day Switcher */}
+            <div className="flex items-center gap-1 ml-2">
+              {allDaysData.map((day, index) => (
+                <button
+                  key={day.day}
+                  onClick={() => {
+                    setCurrentDay(index);
+                    setCurrentPage(0);
+                  }}
+                  className={`w-8 h-8 rounded-full text-sm font-bold transition-all duration-200 ${
+                    currentDay === index
+                      ? "bg-amber-500 text-white shadow-md"
+                      : "bg-amber-100 text-amber-600 hover:bg-amber-200"
+                  }`}
+                >
+                  {day.day}
+                </button>
+              ))}
+            </div>
           </div>
 
           {/* Progress */}

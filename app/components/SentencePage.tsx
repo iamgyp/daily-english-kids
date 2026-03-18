@@ -17,8 +17,8 @@ export default function SentencePage({
   sentenceId,
   day 
 }: SentencePageProps) {
-  // Use placeholder images - in production these would be generated
-  const imageUrl = `/images/day-${String(day).padStart(3, '0')}-sentence-${sentenceId}.png`;
+  // Use generated images from public/images folder
+  const imageUrl = `/images/day-${String(day).padStart(3, '0')}/sentence-${sentenceId}.png`;
   
   return (
     <div className="flex flex-col items-center justify-center h-full w-full px-6 py-8">
@@ -29,20 +29,13 @@ export default function SentencePage({
         transition={{ duration: 0.5 }}
         className="relative w-full max-w-2xl aspect-[4/3] mb-8 rounded-3xl overflow-hidden shadow-2xl border-4 border-white"
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-yellow-200 via-pink-100 to-blue-200 flex items-center justify-center">
-          {/* Placeholder illustration */}
-          <div className="text-center p-8">
-            <motion.div
-              initial={{ scale: 0 }}
-              animate={{ scale: 1 }}
-              transition={{ delay: 0.3, type: "spring" }}
-              className="text-9xl mb-4"
-            >
-              {day === 1 ? ["🌅", "🌞", "😊", "⚡", "🌈"][sentenceId - 1] : ["🥞", "🧼", "😋", "🙏", "😊"][sentenceId - 1]}
-            </motion.div>
-            <p className="text-amber-700/60 text-lg">Illustration</p>
-          </div>
-        </div>
+        <Image
+          src={imageUrl}
+          alt={english}
+          fill
+          className="object-cover"
+          priority
+        />
         
         {/* Decorative frame */}
         <div className="absolute inset-0 border-8 border-white/30 rounded-3xl pointer-events-none" />

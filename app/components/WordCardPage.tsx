@@ -9,10 +9,12 @@ interface Keyword {
 
 interface WordCardPageProps {
   keywords: Keyword[];
-  onCardClick?: (word: string) => void;
+  onCardClick?: (word: string, day: number, sentenceId: number) => void;
+  day: number;
+  sentenceId: number;
 }
 
-export default function WordCardPage({ keywords, onCardClick }: WordCardPageProps) {
+export default function WordCardPage({ keywords, onCardClick, day, sentenceId }: WordCardPageProps) {
   return (
     <div className="flex flex-col items-center justify-center h-full w-full px-8 py-12">
       <motion.h2
@@ -32,7 +34,7 @@ export default function WordCardPage({ keywords, onCardClick }: WordCardPageProp
             transition={{ delay: index * 0.2, duration: 0.5 }}
             whileHover={{ scale: 1.05, rotateY: 5 }}
             whileTap={{ scale: 0.95 }}
-            onClick={() => onCardClick?.(keyword.word)}
+            onClick={() => onCardClick?.(keyword.word, day, sentenceId)}
             className="relative w-full md:w-72 h-80 bg-gradient-to-br from-yellow-100 via-pink-50 to-blue-100 
                        rounded-3xl shadow-xl border-4 border-white cursor-pointer
                        flex flex-col items-center justify-center p-6

@@ -117,14 +117,18 @@ export default function Home() {
     }
   }, [currentPage, currentDay, pages]);
 
-  const handleWordClick = useCallback((word: string) => {
-    // Speak the word
+  const handleWordClick = useCallback((word: string, day: number, sentenceId: number) => {
+    // Play pre-generated audio file
     if (typeof window !== "undefined") {
-      const utterance = new SpeechSynthesisUtterance(word);
-      utterance.lang = "en-US";
-      utterance.rate = 0.7;
-      utterance.pitch = 1.2;
-      window.speechSynthesis.speak(utterance);
+      const audio = new Audio(`/audio/day-${String(day).padStart(3, '0')}-sentence-${sentenceId}-word-${word.toLowerCase().replace(/\s+/g, '-')}.mp3`);
+      audio.play().catch(() => {
+        // Fallback to speech synthesis if audio file not found
+        const utterance = new SpeechSynthesisUtterance(word);
+        utterance.lang = "en-US";
+        utterance.rate = 0.7;
+        utterance.pitch = 1.2;
+        window.speechSynthesis.speak(utterance);
+      });
     }
   }, []);
 
@@ -192,6 +196,8 @@ export default function Home() {
           <WordCardPage
             keywords={data.keywords}
             onCardClick={handleWordClick}
+            day={currentDayData.day}
+            sentenceId={data.id}
           />
         ) : null;
 
